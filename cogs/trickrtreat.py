@@ -132,7 +132,7 @@ class TrickRTreat(commands.Cog):
                          counter+=1
                  sent_message = await channel.send(file=send_file, embed=trtEmbed)
                  try:
-                     message = await self.bot.wait_for('message', timeout=60.0, check=lambda message: message.content.startswith(trt))
+                     message = await self.bot.wait_for('message', timeout=60.0, check=lambda message: message.content.lower().startswith(trt))
                      weekend_mult = 1
                      successEmbed = discord.Embed(color=defaultEmbedColor)
                      successEmbed.set_image(url=f'attachment://{file}')
