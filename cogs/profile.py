@@ -75,6 +75,7 @@ class Profile(commands.Cog):
             await ctx.guild.edit(banner=bannerBytes)
             await ctx.guild.edit(icon=iconBytes)
             await self.bot.user.edit(avatar=pfpBytes)
+            await self.bot.banner.edit(banner=bannerBytes)
 
         if theme == "winter":
             with open(f"{themeDir}theme.txt", "w", encoding="utf-8") as file:
@@ -93,6 +94,7 @@ class Profile(commands.Cog):
             await ctx.guild.edit(banner=bannerBytes)
             await ctx.guild.edit(icon=iconBytes)
             await self.bot.user.edit(avatar=pfpBytes)
+            await self.bot.banner.edit(banner=bannerBytes)
 
         await setStatus(self)
 
