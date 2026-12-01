@@ -62,10 +62,10 @@ class Profile(commands.Cog):
         if theme == "default":
             with open(f"{themeDir}theme.txt", "w", encoding="utf-8") as file:
                      file.write("default")
-            with open(f'{themeDir}{theme}/banner.jpg', 'rb') as bannerFile:
+            with open(f'{themeDir}{theme}/banner.gif', 'rb') as bannerFile:
                  bannerBytes = bannerFile.read()
                  bannerFile.close()
-            with open(f'{themeDir}{theme}/icon.jpg', 'rb') as iconFile:
+            with open(f'{themeDir}{theme}/icon.gif', 'rb') as iconFile:
                  iconBytes = iconFile.read()
                  iconFile.close()
             with open(f'{themeDir}{theme}/pfp.jpg', 'rb') as pfpFile:
@@ -83,7 +83,7 @@ class Profile(commands.Cog):
             with open(f'{themeDir}{theme}/winterbanner.jpg', 'rb') as bannerFile:
                 bannerBytes = bannerFile.read()
                 bannerFile.close()
-            with open(f'{themeDir}{theme}/wintericon.jpg', 'rb') as iconFile:
+            with open(f'{themeDir}{theme}/wintericon.gif', 'rb') as iconFile:
                 iconBytes = iconFile.read()
                 iconFile.close()
             with open(f'{themeDir}{theme}/winterpfp.jpg', 'rb') as pfpFile:
