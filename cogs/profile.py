@@ -94,7 +94,7 @@ class Profile(commands.Cog):
             await ctx.guild.edit(banner=bannerBytes)
             await ctx.guild.edit(icon=iconBytes)
             await self.bot.user.edit(avatar=pfpBytes)
-            await self.bot.banner.edit(banner=bannerBytes)
+            await self.bot.user.edit(banner=bannerBytes)
 
         await setStatus(self)
 
